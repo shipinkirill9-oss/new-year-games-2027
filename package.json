@@ -1,0 +1,15 @@
+{
+  "name": "new-year-games",
+  "version": "1.0.0",
+  "description": "Новогодний сборник настольных игр 2-в-1: Новогодняя гонка до курантов и Кто испортил Новый год?",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0"
+  }
+}
